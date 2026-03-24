@@ -1,0 +1,9 @@
+UbeLate=11
+BlackMamba=11
+AvocaGedo=11
+StrawVery=0
+Creamelaty=10
+MuChocoLte=11
+MelonICEtea=11
+MiloDeCaffe=11
+OreaDeCaffe=11

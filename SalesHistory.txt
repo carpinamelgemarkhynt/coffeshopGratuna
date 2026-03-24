@@ -1,0 +1,16 @@
+Date/Time: 2025-11-12 11:09:20
+Item: StrawVery
+Qty: 11
+Price: ₱129.05
+Total: ₱1419.55
+Payment: Maya
+Order Type: Take Out
+-------------------------------
+Date/Time: 2025-11-12 11:10:43
+Item: Creamelaty
+Qty: 1
+Price: ₱89.02
+Total: ₱89.02
+Payment: GCash
+Order Type: Dine In
+-------------------------------
